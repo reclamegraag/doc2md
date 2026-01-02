@@ -1,0 +1,43 @@
+{
+  "name": "doc2md",
+  "version": "1.0.0",
+  "description": "CLI tool to crawl online documentation and convert to Markdown files",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "doc2md": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "documentation",
+    "markdown",
+    "crawler",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-progress": "^3.12.0",
+    "commander": "^11.1.0",
+    "puppeteer": "^24.34.0",
+    "turndown": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.5",
+    "@types/node": "^20.10.0",
+    "@types/turndown": "^5.0.4",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  }
+}
